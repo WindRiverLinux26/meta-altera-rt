@@ -9,7 +9,7 @@ SRC_URI += "file://rt-plot-generator.py"
 
 RDEPENDS:${PN} = "python3-core python3-pandas python3-matplotlib"
 
-SRC_DIR = "${WORKDIR}"
+SRC_DIR = "${UNPACKDIR}"
 
 do_install() {
     install -d ${D}${bindir}
